@@ -9,7 +9,7 @@ Sistem ini membantu monitoring penjualan secara real-time, lebih rapi, dan terpu
 
 ## Tampilan Sistem
 
-![Dashboard](sales performance analysis.jpeg)
+![Dashboard](sales_performance_analysis.jpeg)
 
 ---
 
@@ -56,7 +56,7 @@ Modul kedua sebagai pusat penyimpanan semua data penjualan.
 Modul ketiga untuk menampilkan data dalam bentuk dashboard interaktif.
 
 ### Tampilan Dashboard
-![Dashboard](sales performance analysis.jpeg)
+![Dashboard](sales_performance_analysis.jpeg)
 
 ### Fungsi:
 - Visualisasi data penjualan
