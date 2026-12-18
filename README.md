@@ -10,6 +10,7 @@ Sistem ini membantu monitoring penjualan secara real-time, lebih rapi, dan terpu
 ## Tampilan Sistem
 
 ![Dashboard](sales_performance_analysis.jpeg)
+![Dashboard](expense_analysis.jpeg)
 
 ---
 
@@ -61,7 +62,7 @@ Modul ketiga untuk menampilkan data dalam bentuk dashboard interaktif.
 ### Fungsi:
 - Visualisasi data penjualan
 - Monitoring performa real-time
-- Filter berdasarkan cabang, produk, atau waktu
+- Filter berdasarkan cabang dan bulan
 
 ### Insight yang ditampilkan:
 - Total penjualan
