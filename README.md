@@ -1,5 +1,5 @@
 # Dashboard Penjualan (data visualisasi)
-link https://datastudio.google.com/reporting/b60860ce-e12d-46e8-be5a-5748ae922327/page/AkDvF
+link https://datastudio.google.com/reporting/1ed9f7ee-ddf6-4356-8dbd-f941d3fc8b7e
 
 Sistem sederhana untuk mencatat, menyimpan, dan memvisualisasikan data penjualan secara otomatis menggunakan Google Form, Google Spreadsheet, dan Looker Studio.
 
@@ -9,7 +9,7 @@ Sistem ini membantu monitoring penjualan secara real-time, lebih rapi, dan terpu
 
 ## Tampilan Sistem
 
-![Dashboard](dashboard.jpeg)
+![Dashboard](sales performance analysis.jpeg)
 
 ---
 
@@ -56,7 +56,7 @@ Modul kedua sebagai pusat penyimpanan semua data penjualan.
 Modul ketiga untuk menampilkan data dalam bentuk dashboard interaktif.
 
 ### Tampilan Dashboard
-![Dashboard](dashboard.jpeg)
+![Dashboard](sales performance analysis.jpeg)
 
 ### Fungsi:
 - Visualisasi data penjualan
